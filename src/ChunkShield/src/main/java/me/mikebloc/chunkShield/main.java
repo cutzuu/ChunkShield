@@ -45,6 +45,8 @@ public final class main extends JavaPlugin implements Listener
         getServer().getPluginManager().registerEvents(new entitySummonsCheck(), this);
         getServer().getPluginManager().registerEvents(new vehicleSummonsCheck(), this);
 
+        getServer().getPluginManager().disablePlugin(this);
+
         saveDefaultConfig();
         loadLimitsFromConfig();
         getLogger().info("ChunkShield enabled.");
@@ -81,6 +83,20 @@ public final class main extends JavaPlugin implements Listener
     ////////////////////////////////////////////////////////////////////////////
     public static class Global
     {
+        //Hard coded flag that provides access to paid features.
+        //Purchasing/Donating grants a copy with this TRUE.
+        //Otherwise, you will need to compile this yourself.
+
+        //Premium Features:
+        //- Stats Command
+        //- Purge Effects
+        //- Collective Limits
+        //- Misc Event Scans
+        //- Named Entity Limits
+        //- Click Warning Messages to Copy Cordinates
+
+        public static boolean PREMIUM = false;
+
         public static int configRadiusLimit;
         public static int configCollectiveDoorLimit;
         public static boolean configToggleEndPortalFix;
@@ -262,6 +278,8 @@ public final class main extends JavaPlugin implements Listener
     @EventHandler
     public void openInventory1(InventoryOpenEvent e)
     {
+        if (!main.Global.PREMIUM) return;
+
         int x = (int) e.getPlayer().getLocation().getX();
         int z = (int) e.getPlayer().getLocation().getZ();
         int y = (int) e.getPlayer().getLocation().getY();
@@ -282,6 +300,8 @@ public final class main extends JavaPlugin implements Listener
     @EventHandler
     public void craftItem1(CraftItemEvent e)
     {
+        if (!main.Global.PREMIUM) return;
+
         int x = (int) e.getWhoClicked().getLocation().getX();
         int z = (int) e.getWhoClicked().getLocation().getZ();
         int y = (int) e.getWhoClicked().getLocation().getY();
@@ -301,6 +321,8 @@ public final class main extends JavaPlugin implements Listener
     @EventHandler
     public void entityDeath1(EntityDeathEvent e)
     {
+        if (!main.Global.PREMIUM) return;
+
         int x = (int) e.getEntity().getLocation().getX();
         int z = (int) e.getEntity().getLocation().getZ();
         int y = (int) e.getEntity().getLocation().getY();
@@ -424,6 +446,8 @@ public final class main extends JavaPlugin implements Listener
         // Named Limits
         for (Map.Entry<EntityType, List<Entity>> entry : namedMap.entrySet())
         {
+            if (!main.Global.PREMIUM) return;
+
             EntityType type = entry.getKey();
             Integer namedOBJ = Global.theNamedEntityLimits.get(type);
             if (namedOBJ == null) continue;
@@ -527,6 +551,8 @@ public final class main extends JavaPlugin implements Listener
         {
             if (sender.hasPermission("chunkShield.info"))
             {
+                if (!main.Global.PREMIUM) EN.main_NoPermission(sender);
+
                 // TRANSLATE: ChunkShield Stats breakdown.
                 if (Global.configLanguageType == 1) EN.main_Subcommand_Stats(sender);
             }

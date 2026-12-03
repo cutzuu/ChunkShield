@@ -188,7 +188,7 @@ public final class blockPlaceCheck implements Listener
 
                             if (player.getGameMode() != GameMode.CREATIVE)b.breakNaturally();
                             else b.setType(Material.AIR, false);
-                            if(main.Global.configTogglePurgeEffect) world.spawnParticle(Particle.LAVA, b.getLocation().toCenterLocation(), 4);
+                            if(main.Global.configTogglePurgeEffect && main.Global.PREMIUM) world.spawnParticle(Particle.LAVA, b.getLocation().toCenterLocation(), 4);
                         }
                         else
                         {
@@ -201,7 +201,7 @@ public final class blockPlaceCheck implements Listener
                             {
                                 if (player.getGameMode() == GameMode.CREATIVE) b.setType(Material.AIR);
                                 else b.breakNaturally();
-                                if(main.Global.configTogglePurgeEffect) world.spawnParticle(Particle.LAVA, b.getLocation().toCenterLocation(), 4);
+                                if(main.Global.configTogglePurgeEffect && main.Global.PREMIUM) world.spawnParticle(Particle.LAVA, b.getLocation().toCenterLocation(), 4);
                             }
                             else
                             {
@@ -225,6 +225,7 @@ public final class blockPlaceCheck implements Listener
         // Collective Check (Doors | Trapdoors | Gates)
         else if (block.getBlockData() instanceof Door || block.getBlockData() instanceof TrapDoor || block.getBlockData() instanceof Gate)
         {
+            if (!main.Global.PREMIUM) return;
             if (main.Global.configCollectiveDoorLimit >= 0)
             {
                 World world = chunk.getWorld();
@@ -273,7 +274,7 @@ public final class blockPlaceCheck implements Listener
                                         Block b2 = world.getBlockAt(b1.getX(), b1.getY()+1, b1.getZ());
                                         b2.setType(Material.AIR, false);
                                     }
-                                    if(main.Global.configTogglePurgeEffect) world.spawnParticle(Particle.LAVA, b1.getLocation().toCenterLocation(), 4);
+                                    if(main.Global.configTogglePurgeEffect && main.Global.PREMIUM) world.spawnParticle(Particle.LAVA, b1.getLocation().toCenterLocation(), 4);
                                     main.Global.blocksPrevented++;
                                 }
                             }
@@ -286,7 +287,7 @@ public final class blockPlaceCheck implements Listener
 
                                     if (player.getGameMode() != GameMode.CREATIVE)b1.breakNaturally();
                                     else b1.setType(Material.AIR, false);
-                                    if(main.Global.configTogglePurgeEffect) world.spawnParticle(Particle.LAVA, b1.getLocation().toCenterLocation(), 4);
+                                    if(main.Global.configTogglePurgeEffect && main.Global.PREMIUM) world.spawnParticle(Particle.LAVA, b1.getLocation().toCenterLocation(), 4);
                                     main.Global.blocksPrevented++;
                                 }
                             }

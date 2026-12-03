@@ -22,6 +22,9 @@ public class EN
     // Primary Method to send out message.
     public static void sendMessageMethod(World world, int x, int z, int y, ClickEvent<ClickEvent.Payload.Text> copyCoords, HoverEvent<?> hoverCoords, Component primaryMessage)
     {
+        if (!main.Global.PREMIUM) copyCoords = ClickEvent.copyToClipboard("");
+        if (!main.Global.PREMIUM) hoverCoords = HoverEvent.showText(Component.text(""));
+
         Component STYLE = Component.text()
                 .append(Component.text("■ ", NamedTextColor.RED))
                 .append(Component.text("- - - - - - - - - - - - - - - - - - - - - - - - - ", NamedTextColor.GRAY))
@@ -51,6 +54,9 @@ public class EN
     /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
     public static @NonNull Component blockPlaceCheck_alertBlockLimitReached(String playerName, Block b, ClickEvent<ClickEvent.Payload.Text> copyCoords, HoverEvent<?> hoverCoords)
     {
+        if (!main.Global.PREMIUM) copyCoords = ClickEvent.copyToClipboard("");
+        if (!main.Global.PREMIUM) hoverCoords = HoverEvent.showText(Component.text(""));
+
         // Player reached STONE limit.
         return Component.text()
                 .append(Component.text("■ ", NamedTextColor.RED))
@@ -65,6 +71,9 @@ public class EN
 
     public static @NonNull Component blockPlaceCheck_alertDoorLimitReached(String playerName, ClickEvent<ClickEvent.Payload.Text> copyCoords, HoverEvent<?> hoverCoords)
     {
+        if (!main.Global.PREMIUM) copyCoords = ClickEvent.copyToClipboard("");
+        if (!main.Global.PREMIUM) hoverCoords = HoverEvent.showText(Component.text(""));
+
         // Player reached DOOR limit.
         return Component.text()
                 .append(Component.text("■ ", NamedTextColor.RED))
@@ -82,6 +91,9 @@ public class EN
     /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
     public static @NonNull Component entitySummonsCheck_EntityAlert_Named(EntityType type, int entitySummonNamedCount, ClickEvent<ClickEvent.Payload.Text> copyCoords, HoverEvent<?> hoverCoords)
     {
+        if (!main.Global.PREMIUM) copyCoords = ClickEvent.copyToClipboard("");
+        if (!main.Global.PREMIUM) hoverCoords = HoverEvent.showText(Component.text(""));
+
         // Removed x10 Named ZOMBIE_VILLAGER.
         return Component.text()
                 .append(Component.text("■ ", NamedTextColor.RED))
@@ -97,6 +109,9 @@ public class EN
 
     public static @NonNull Component entitySummonsCheck_EntityAlert_UnNamed(EntityType type, int entitySummonUnNamedCount, ClickEvent<ClickEvent.Payload.Text> copyCoords, HoverEvent<?> hoverCoords)
     {
+        if (!main.Global.PREMIUM) copyCoords = ClickEvent.copyToClipboard("");
+        if (!main.Global.PREMIUM) hoverCoords = HoverEvent.showText(Component.text(""));
+
         // Removed x10 ZOMBIE_VILLAGER.
         return Component.text()
                 .append(Component.text("■ ", NamedTextColor.RED))
@@ -111,6 +126,9 @@ public class EN
 
     public static @NonNull Component entitySummonsCheck_EntityAlert_NotRemoved(int length, ClickEvent<ClickEvent.Payload.Text> copyCoords, HoverEvent<?> hoverCoords)
     {
+        if (!main.Global.PREMIUM) copyCoords = ClickEvent.copyToClipboard("");
+        if (!main.Global.PREMIUM) hoverCoords = HoverEvent.showText(Component.text(""));
+
         // CHUNK WARNING: Found x10 entities.
         return Component.text()
                 .append(Component.text("■ ", NamedTextColor.RED))
@@ -132,6 +150,9 @@ public class EN
     // Removed x10 Vehicle(s).
     public static @NonNull Component vehicleSummonsCheck_alertVehicleLimit(ClickEvent<ClickEvent.Payload.Text> copyCoords, HoverEvent<?> hoverCoords)
     {
+        if (!main.Global.PREMIUM) copyCoords = ClickEvent.copyToClipboard("");
+        if (!main.Global.PREMIUM) hoverCoords = HoverEvent.showText(Component.text(""));
+
         return Component.text()
                 .append(Component.text("■ ", NamedTextColor.RED))
                 .append(Component.text("Removed ", NamedTextColor.YELLOW))

@@ -20,6 +20,7 @@ public final class vehicleSummonsCheck implements Listener
     @EventHandler
     public void onVehicleCreate(VehicleCreateEvent e)
     {
+        if (!main.Global.PREMIUM) return;
         World world = e.getVehicle().getWorld();
         Entity vehicle = e.getVehicle();
 
@@ -35,6 +36,7 @@ public final class vehicleSummonsCheck implements Listener
     @EventHandler
     public void vehicleMoveCheck (VehicleMoveEvent e)
     {
+        if (!main.Global.PREMIUM) return;
         World world = e.getVehicle().getWorld();
         Entity vehicle = e.getVehicle();
 
@@ -69,9 +71,12 @@ public final class vehicleSummonsCheck implements Listener
                         y = (int) entity.getLocation().getY();
                         z = (int) entity.getLocation().getZ();
                         main.Global.Entity_vehicleCount++;
-                        entity.getLocation();
-                        if (main.Global.Entity_vehicleCount < 10 && main.Global.configTogglePurgeEffect) world.spawnParticle(Particle.LAVA, entity.getLocation().toCenterLocation(), 4);
                         main.Global.vehiclesPrevented++;
+                        entity.getLocation();
+
+                        if(!main.Global.PREMIUM)return;
+                        if (main.Global.Entity_vehicleCount < 10 && main.Global.configTogglePurgeEffect) world.spawnParticle(Particle.LAVA, entity.getLocation().toCenterLocation(), 4);
+
                     }
                 }
             }

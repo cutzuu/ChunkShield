@@ -10,9 +10,6 @@
 ###############################
 #        Configuration        #
 ###############################
-# When anything is purged, a small flame poofs.
-# Does not occur during Chunk Loading and stops after 10 instantaneous removals.
-PurgeEffects: true
 
 # A HUGE CPU Saver. Minimum Threshold to justify checking a chunk at all.
 # This only applies to Scan-Chunks-Upon-Loading.
@@ -39,18 +36,31 @@ BlockCheck-50%: false
 EntityCheck: true
 EntityCheck-50%: false
 
-# 10% Chance Misc Events that can trigger a chunk scan.
-Scan-Chunk-Upon-Crafting: false
-Scan-Chunk-Upon-Entity-Dying: false
-Scan-Chunk-Upon-Opening-Container: false
-
-# Prevent Server Lag/Crashing via checking vicinity limit for boats and mineCarts.
-VehicleRadiusCheck: true
-
 # READ ME
 # Adding Portal Frames to list can break portals.
 # This instead, prevents placement and removes any End Portal Frames found in the inventory.
 end-portal-fix: true
+
+###############################
+#      Premium  Features      # ########################################################################################
+###############################
+
+# Stats Command
+# Purge Effects
+# Collective Limits
+# Misc Event Scans
+# Named Entity Limits
+# Click Warning Messages to Copy Cordinates
+
+# paypal.me/1626
+# Email: cutzuu.contact@gmail.com
+# Provide transaction ID upon emailing me. Can be found in your payment history.
+# Will receive within 24 hours max.
+################################################################################
+
+# When anything is purged, a small flame poofs.
+# Does not occur during Chunk Loading and stops after 10 instantaneous removals.
+PurgeEffects: true
 
 ###############################
 #      Collective Checks      #
@@ -62,6 +72,28 @@ ChunkDoorLimit: 40
 ChunkVehicleLimit: 20
 # Block radius to allow the vehicle limit within. (More than 20 Boats cant exist within 32 blocks.)
 vehicle-radius: 32
+
+# Prevent Server Lag/Crashing via checking vicinity limit for boats and mineCarts.
+VehicleRadiusCheck: true
+
+# 10% Chance Misc Events that can trigger a chunk scan.
+Scan-Chunk-Upon-Crafting: false
+Scan-Chunk-Upon-Entity-Dying: false
+Scan-Chunk-Upon-Opening-Container: false
+
+###############################
+#     Named Entity Limits     #
+###############################
+# Named Entity limits PER chunk.
+# These ADD onto the total of a mob. EX: 5 named and 2 unnamed are 7.
+named-entity-limits:
+  CAT: 5
+  WOLF: 5
+  HORSE: 5
+  DONKEY: 5
+  VILLAGER: 20
+
+########################################################################################################################
 
 
 ###############################
@@ -92,18 +124,6 @@ block-limits:
   REPEATER: 20
   COMPARATOR: 20
   REDSTONE_WIRE: 100
-
-###############################
-#     Named Entity Limits     #
-###############################
-# Named Entity limits PER chunk.
-# These ADD onto the total of a mob. EX: 5 named and 2 unnamed are 7.
-named-entity-limits:
-  CAT: 5
-  WOLF: 5
-  HORSE: 5
-  DONKEY: 5
-  VILLAGER: 20
 
 ###############################
 #        Entity Limits        #

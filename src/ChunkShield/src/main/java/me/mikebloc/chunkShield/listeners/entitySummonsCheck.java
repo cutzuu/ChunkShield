@@ -103,7 +103,7 @@ public final class entitySummonsCheck implements Listener
                     list.get(entitySummonUnNamedCount).remove();
                     if (entitySummonUnNamedCount < 10)
                     {
-                        if(main.Global.configTogglePurgeEffect) world.spawnParticle(Particle.LAVA, list.get(entitySummonUnNamedCount).getLocation().toCenterLocation(), 4);
+                        if(main.Global.configTogglePurgeEffect && main.Global.PREMIUM) world.spawnParticle(Particle.LAVA, list.get(entitySummonUnNamedCount).getLocation().toCenterLocation(), 4);
                     }
                     main.Global.entitiesRemoved++;
                 }
@@ -128,6 +128,7 @@ public final class entitySummonsCheck implements Listener
         // Named Limits
         for (Map.Entry<EntityType, List<Entity>> entry : namedEntityList.entrySet())
         {
+            if (!main.Global.PREMIUM) return;
             EntityType type = entry.getKey();
             Integer namedOBJ = main.Global.theNamedEntityLimits.get(type);
             List<Entity> list = entry.getValue();
