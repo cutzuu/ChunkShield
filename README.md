@@ -12,7 +12,6 @@ Drop a ⭐ to support and stay up to date!
 - All togglable.
 - Drop and Go Ready! Default Config does not interfere with vanilla gameplay.
 - Lightweight, all checks are made with performance in mind.
-- **English / Español / Русский**
 
 ## Simplicity
 - ChunkShield offers all the protections you could want.
