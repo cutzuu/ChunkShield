@@ -5,6 +5,10 @@ Drop a ⭐ to support and stay up to date!
 - Consider [donating!](https://ko-fi.com/cutzuu)
 - Download [here!](https://modrinth.com/plugin/chunkshield)
 
+# Support
+🟡1.7.10 / 🟢1.8.8 / 🟢1.12.2 / 🟢1.16.5 / 🟢Latest
+- Check [here](https://github.com/cutzuu/ChunkShield/issues/30) for issues among older versions.
+
 ## Features
 - Limit Blocks / Entities / Named Entities within a Chunk.
 - Limit for Boats/Rafts/Minecarts
