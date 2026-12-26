@@ -1,23 +1,28 @@
-# 1.16.5 BRANCH
-⚠️ If you are looking for the latest MC version, please to return to the main branch. ⚠️
+# ChunkShield 1.16.5
+> Chunk Protection that limits mobs, named mobs, blocks, entities of your choice.
 
-### 1.16 API supports 1.16 to 26.3
-
-## Support
 Drop a ⭐ to support and stay up to date!
-- Consider [donating!](https://ko-fi.com/mikebloc)
+- Consider [donating!](https://ko-fi.com/cutzuu)
 - Download [here!](https://modrinth.com/plugin/chunkshield)
 
+# Support
+🟡1.7.10 / 🟢1.8.8 / 🟢1.12.2 / 🟢1.16.5 / 🟢Latest
+- Check [here](https://github.com/cutzuu/ChunkShield/issues/30) for issues among older versions.
+
 ## Features
-- Limit Certain Blocks / Entities / Named Entities within a Chunk.
-- Radius Limit for Boats/Rafts/Minecarts
-- Alerts for who and where.
-- Togglable checks and conditions.
-- Automatic Protection/Priority over Named Entities.
+- Limit Blocks / Entities / Named Entities within a Chunk.
+- Limit for Boats/Rafts/Minecarts
+- Detailed alerts in chat/console.
+- All togglable.
 - Drop and Go Ready! Default Config does not interfere with vanilla gameplay.
 - Lightweight, all checks are made with performance in mind.
 
-## Differences from main branch (1.0.11 - 26.2 - Sep 2, 2026)
-- The config error for if you have any doors/trapdoors/gates was gutted due to syntax. Sooo don't do that, pumpkin.
+## Simplicity
+- ChunkShield offers all the protections you could want.
+- No unnecessary or obscure features that inadvertently put your server at risk.
 
-[All rights reserved. Mike Bloc](https://github.com/mikebloc/.github/tree/main/documentation/legal.md)
+<img width="500" height="500" alt="3b44cf92f3359355bb5a965e3f6bd885c0b4cb28" src="https://github.com/user-attachments/assets/7da2c327-669d-4385-9f0a-a4786129a884" />
+
+<img width="500" height="500" alt="Untitled" src="https://github.com/user-attachments/assets/6e9e1938-09a7-4c58-b2dc-03d92b9ee106" />
+
+[All rights reserved. Cutzuu](https://github.com/cutzuu/.github/blob/main/documentation/license.md)
