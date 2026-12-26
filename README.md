@@ -1,4 +1,4 @@
-# ChunkShield 1.8.8
+# ChunkShield 1.7.10
 > Chunk Protection that limits mobs, named mobs, blocks, entities of your choice.
 
 Drop a ⭐ to support and stay up to date!
