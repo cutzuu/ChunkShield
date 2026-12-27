@@ -7,7 +7,7 @@ Drop a ⭐ to support and stay up to date!
 - Premium [ [Voxel.Shop](https://voxel.shop/product/11135/chunkshield-premium) ][ LINK2 ]
 
 ## Premium
-If you are interested in the premium version, visit [here](https://github.com/cutzuu/ChunkShield/blob/main/Documentation/Premium.md).
+If you are interested in the premium version, read more [here](https://github.com/cutzuu/ChunkShield/blob/main/Documentation/Premium.md).
 
 ## Support
 🟡1.7.10 / 🟢1.8.8 / 🟢1.12.2 / 🟢1.16.5 / 🟢Latest
