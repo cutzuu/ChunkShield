@@ -21,7 +21,7 @@ If you are interested in the premium version, visit [here](https://github.com/cu
 - Purge Effects
 - Misc Event Scans
   
-## Features
+## Lite Features
 - Limit Blocks/Entities within a Chunk.
 - Limit Boats/Rafts/Minecarts
 - Detailed alerts in chat/console.
