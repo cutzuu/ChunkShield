@@ -11,7 +11,7 @@ If you are interested in the premium version, read more [here](https://github.co
 
 ## Support
 🟡1.7.10 / 🟢1.8.8 / 🟢1.12.2 / 🟢1.16.5 / 🟢Latest
-- Check [here](https://github.com/cutzuu/ChunkShield/issues) for issues among older versions.
+- Check [here](https://github.com/cutzuu/ChunkShield/issues/2) for issues among older versions.
 
 ## Premium Features
 - Collective Limits for 80+ doors, gates, trapdoors, copper variants, boats, and carts.
