@@ -14,7 +14,7 @@ If you are interested in the premium version, read more [here](https://github.co
 - Check [here](https://github.com/cutzuu/ChunkShield/issues/2) for issues among older versions.
 
 ## Premium Features
-- Collective Limits for 80+ doors, gates, trapdoors, copper variants, boats, and carts.
+- Collective Limits for 70 doors, gates, trapdoors, and all copper variants.
 - Named Entity Limits to give named mobs a separate limit entirely.
 - Click warning messages to copy coordinates
 - Stats Command
@@ -22,6 +22,7 @@ If you are interested in the premium version, read more [here](https://github.co
 - Misc Event Scans
   
 ## Lite Features
+- Collective Limits for all boats and carts.
 - Limit Blocks/Entities within a Chunk.
 - Limit Boats/Rafts/Minecarts
 - Detailed alerts in chat/console.
