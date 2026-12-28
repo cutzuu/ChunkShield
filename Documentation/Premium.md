@@ -4,17 +4,18 @@ Thank you for your interest in purchasing, you can find all details below to get
 # Purchasing
 You can purchase at [Voxel.Shop](https://voxel.shop/product/11135/chunkshield-premium) or LINK2
 
-Or reach out to me directly on [Discord](https://discord.gg/2v6RU6WH4x) and [Donate $8](https://ko-fi.com/cutzuu).
+Alternatively, reach out on [Discord](https://discord.gg/2v6RU6WH4x) and [Donate $10](https://ko-fi.com/cutzuu).
 
-By purchasing, you receive:
-- Frequent releases.
+### Benefits
+- Premium features.
+- Updates 24 hours before Lite.
 - Priority support through Discord.
 - Exclusive role and channels. 
 
 # Premium Features
 ### Collective Limits
-When enabled, you no longer have to list every type:
-- Door
+When enabled, you no longer have to list every type of:
+- Door, including copper variants.
 - Trapdoor, including copper variants.
 - Gate
 - Boat/Raft
@@ -38,4 +39,4 @@ Small puffs of flames burst when an entity or block is removed.
 > This is limited to ten instantaneous removals to prevent frame-rate drops.
 
 ### Misc Event Scans
-By random chance, have the chunk of a player scanned if they open an inventory, craft, or an entity dies.
+By 10% chance, have the chunk of a player scanned if they open an inventory, craft, or an entity dies.
