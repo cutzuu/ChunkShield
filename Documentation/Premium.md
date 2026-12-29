@@ -4,7 +4,7 @@ Thank you for your interest in purchasing, you can find all details below to get
 # Purchasing
 You can purchase at [Voxel.Shop](https://voxel.shop/product/11135/chunkshield-premium) or LINK2
 
-Alternatively, reach out on [Discord](https://discord.gg/2v6RU6WH4x) and [Donate $10](https://ko-fi.com/cutzuu).
+Alternatively, reach out on [Discord](https://discord.gg/2v6RU6WH4x) and [Donate $5](https://ko-fi.com/cutzuu) instead of $10, for taking your time to read this.
 
 ### Benefits
 - Premium features.
