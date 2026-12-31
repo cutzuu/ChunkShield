@@ -15,13 +15,10 @@ Alternatively, reach out on [Discord](https://discord.gg/2v6RU6WH4x) and [Donate
 # Premium Features
 ### Collective Limits
 When enabled, you no longer have to list every type of:
-- Door, including copper variants.
-- Trapdoor, including copper variants.
-- Gate
-- Boat/Raft
-- Minecart
-
-There are over 80 items!
+- Doors, including copper variants.
+- Trapdoors, including copper variants.
+- Gates
+> There are over 70 items!
 
 ### Named Entity Limits
 Set specific limited for named entities of your choice to protect what players name.
