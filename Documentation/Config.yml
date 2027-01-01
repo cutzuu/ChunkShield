@@ -16,7 +16,7 @@
 MinimumEntityRequirement: 10    # Recommend 5 - 25.
 
 # Amount to inform you of chunks with larger amounts of entities.
-WarningRequirement: 50             # Recommend 50 - 70
+WarningRequirement: 50   # Recommend 50 - 70
 
 # Notification Toggles (Must have chunkshield.alerts perm)
 BlockLimits: true
@@ -41,22 +41,16 @@ EntityCheck-50%: false
 # This instead, prevents placement and removes any End Portal Frames found in the inventory.
 end-portal-fix: true
 
+# Collective Chunk Limit for all Mine Carts | Boats | Rafts. There are 10+
+ChunkVehicleLimit: 20
+# Block radius to allow the vehicle limit within. (More than 20 Boats cant exist within 32 blocks.)
+vehicle-radius: 32
+# Prevent Server Lag/Crashing via checking vicinity limit for boats and mineCarts.
+VehicleRadiusCheck: true
+
 ###############################
 #      Premium  Features      # ########################################################################################
 ###############################
-
-# MC Version Compatibility
-# Stats Command
-# Purge Effects
-# Collective Limits
-# Misc Event Scans
-# Named Entity Limits
-# Click Warning Messages to Copy Cordinates
-
-# ko-fi.com/cutzuu
-# Email: cutzuu.contact@gmail.com
-# Will receive within 24 hours.
-################################################################################
 
 # When anything is purged, a small flame poofs.
 # Does not occur during Chunk Loading and stops after 10 instantaneous removals.
@@ -65,16 +59,9 @@ PurgeEffects: true
 ###############################
 #      Collective Checks      #
 ###############################
-# Collective Chunk Limit for all Doors | Gates | Trapdoors. There are 40+
-# Collective Chunk Limit for all Mine Carts | Boats | Rafts. There are 20+
+# Collective Chunk Limit for all Doors | Gates | Trapdoors. There are 70+
 # -1 to disable
 ChunkDoorLimit: 40
-ChunkVehicleLimit: 20
-# Block radius to allow the vehicle limit within. (More than 20 Boats cant exist within 32 blocks.)
-vehicle-radius: 32
-
-# Prevent Server Lag/Crashing via checking vicinity limit for boats and mineCarts.
-VehicleRadiusCheck: true
 
 # 10% Chance Misc Events that can trigger a chunk scan.
 Scan-Chunk-Upon-Crafting: false
